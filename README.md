@@ -10,7 +10,7 @@ Open `index.html`, or serve this directory with any static file server.
 
 ## Privacy
 
-The page shows August 3 and La Habra, California. It does not publish a birth time, birthplace coordinates, or the birth year.
+The page shows August 3. It does not publish a birth time, coordinates, or the birth year.
 
 ## Fonts
 
